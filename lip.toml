@@ -1,12 +1,12 @@
 format = 4
 id = "github.com/GamingPrince76/AeroMap-LL-Android"
-version = "2.6.4"
+version = "2.6.5"
 
 [info]
 name = "AeroMap"
 description = "Native Android minimap and HD interactive World Map mod for Minecraft Bedrock 1.26.* with auto-seed biome and structure finder, waypoints, and cave mode."
 tags = ["utility", "visual", "minimap"]
-logo = "https://raw.githubusercontent.com/GamingPrince76/AeroMap-LL-Android/v2.6.4/assets/icon.png"
+logo = "https://raw.githubusercontent.com/GamingPrince76/AeroMap-LL-Android/v2.6.5/assets/icon.png"
 
 [[variants.""]]
 side = "client"
